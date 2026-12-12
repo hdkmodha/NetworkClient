@@ -6,7 +6,7 @@
 //
 
 import Foundation
-import Helpers
+import Utilities
 
 public struct WebResource<Value: Codable> {
     

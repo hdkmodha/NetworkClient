@@ -18,14 +18,14 @@ let package = Package(
         .target(
             name: "NetworkClient",
             dependencies: [
-                "Helpers"
+                "Utilities"
             ],
             swiftSettings: [
                 .enableUpcomingFeature("StrictConcurrency")
             ]
         ),
         .target(
-            name: "Helpers",
+            name: "Utilities",
             dependencies: []
         ),
         
